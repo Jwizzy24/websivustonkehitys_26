@@ -1,0 +1,334 @@
+p {
+    color: #D4AF37;
+}
+
+body {
+    margin: 0;
+    background-color: #F8F8F8;
+    font-family: Arial, sans-serif;
+}
+
+h1 {
+    font-size: 2em;
+}
+
+header {
+    background-color: #105014;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 25px 40px;
+    flex-wrap: wrap;
+    gap: 20px;
+}
+
+.logo {
+    color: white;
+    font-size: 24px;
+    font-weight: bold;
+    text-decoration: none;
+}
+
+nav {
+    display: flex;
+    gap: 25px;
+    flex-wrap: wrap;
+}
+
+nav a {
+    color: #D4AF37;
+    text-decoration: none;
+    font-size: 16px;
+    font-weight: bold;
+    text-transform: uppercase;
+    transition: 0.3s;
+}
+
+nav a:hover {
+    color: #70bfff;
+}
+.liity-mukaan {
+    background-color: #101010;
+    color: white;
+    padding: 60px 30px;
+    text-align: center;
+}
+
+.liity-mukaan h2 {
+    color: #D4AF37;
+    font-size: 32px;
+}
+
+.liity-mukaan p {
+    line-height: 1.6;
+}
+
+.toiminta {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 20px;
+    max-width: 1000px;
+    margin: 35px auto;
+}
+
+.toiminta-kortti {
+    border: 1px solid #D4AF37;
+    padding: 25px;
+    border-radius: 8px;
+    transition: 0.3s;
+}
+
+.toiminta-kortti h3 {
+    color: #D4AF37;
+}
+
+.toiminta-kortti:hover {
+    background-color: #252525;
+    transform: translateY(-5px);
+}
+
+.yhteys-painike {
+    display: inline-block;
+    background-color: #D4AF37;
+    color: black;
+    padding: 15px 35px;
+    text-decoration: none;
+    font-weight: bold;
+    border-radius: 5px;
+    transition: 0.3s;
+}
+
+.yhteys-painike:hover {
+    background-color: white;
+}
+
+.slogan {
+    color: #D4AF37;
+    font-style: italic;
+    margin-top: 30px;
+}
+
+@media (max-width: 600px) {
+    .toiminta {
+        grid-template-columns: 1fr;
+    }
+}
+h3 {
+    color: #D4AF37;
+    text-align: center;
+    font-style: italic;
+}
+
+.meista {
+    max-width: 900px;
+    margin: auto;
+    padding: 30px;
+}
+
+.meista p {
+    font-size: 18px;
+    line-height: 1.8;
+}
+
+.allez {
+    text-align: center;
+    font-size: 35px;
+}
+
+
+.yhdessa h3 {
+    color: #D4AF37;
+    font-style: italic;
+}
+
+.yhdessa p {
+    font-size: 18px;
+    line-height: 1.7;
+}
+
+@media (max-width: 700px) {
+    .henkilot-ruudukko {
+        grid-template-columns: 1fr;
+    }
+
+    .henkilot {
+        padding: 15px;
+    }
+}
+.joukkue {
+    background-color: black;
+    color: white;
+    font-family: Arial;
+    max-width: 900px;
+    margin: auto;
+    padding: 40px;
+}
+
+.joukkue h1 {
+    color: #D4AF37;
+    text-align: center;
+    font-size: 36px;
+}
+
+.joukkue h2 {
+    color: #D4AF37;
+    font-size: 28px;
+    margin-top: 40px;
+}
+
+.joukkue h3 {
+    color: #D4AF37;
+    text-align: center;
+}
+
+.joukkue p {
+    font-size: 18px;
+    line-height: 1.8;
+}
+
+.joukkue hr {
+    background-color: #D4AF37;
+    height: 1px;
+    border: none;
+    margin: 30px 0;
+}
+
+.liity-joukkueeseen {
+    text-align: center;
+}
+
+.joukkue-painike {
+    display: inline-block;
+    background-color: #D4AF37;
+    color: black;
+    padding: 15px 30px;
+    text-decoration: none;
+    font-weight: bold;
+    border-radius: 5px;
+}
+.joukkue-painike:hover {
+    background-color: white;
+}
+.yhteystiedot {
+    background-color: black;
+    color: white;
+    font-family: Arial;
+    max-width: 900px;
+    margin: auto;
+    padding: 40px;
+    text-align: center;
+}
+
+.yhteystiedot h1 {
+    color: #D4AF37;
+    font-size: 36px;
+}
+
+.yhteystiedot h2 {
+    color: #D4AF37;
+    font-size: 28px;
+    margin-top: 35px;
+}
+
+.yhteystiedot h3 {
+    color: #D4AF37;
+    font-size: 20px;
+}
+
+.yhteystiedot p {
+    font-size: 18px;
+    line-height: 1.7;
+}
+
+.yhteystiedot a {
+    color: #D4AF37;
+    text-decoration: none;
+    font-size: 18px;
+}
+
+.yhteystiedot a:hover {
+    color: white;
+}
+
+.yhteystiedot hr {
+    background-color: #D4AF37;
+    height: 1px;
+    border: none;
+    margin: 35px 0;
+}
+
+.some a {
+    display: inline-block;
+    border: 1px solid #D4AF37;
+    padding: 12px 25px;
+    margin: 10px;
+    border-radius: 5px;
+}
+
+.some a:hover {
+    background-color: #D4AF37;
+    color: black;
+}
+.ottelut {
+    background-color: black;
+    color: white;
+    max-width: 1000px;
+    margin: auto;
+    padding: 30px;
+    text-align: center;
+}
+
+.ottelut h1 {
+    color: #D4AF37;
+    font-size: 36px;
+}
+
+.ottelut h2 {
+    color: #D4AF37;
+}
+
+.ottelut h3 {
+    color: #D4AF37;
+}
+
+.seuraava-ottelu {
+    background-color: #151515;
+    border: 1px solid #D4AF37;
+    border-radius: 10px;
+    padding: 25px;
+    margin: 30px 0;
+}
+
+.ottelut table {
+    width: 100%;
+    border-collapse: collapse;
+    margin: 30px 0;
+}
+
+.ottelut th {
+    background-color: #D4AF37;
+    color: black;
+    padding: 10px;
+}
+
+.ottelut td {
+    border-bottom: 1px solid #D4AF37;
+    padding: 10px;
+}
+
+.ottelut tr:hover td {
+    background-color: #252525;
+}
+.tulospalvelu {
+    display: inline-block;
+    background-color: #D4AF37;
+    color: black;
+    padding: 15px 25px;
+    text-decoration: none;
+    border-radius: 5px;
+    font-weight: bold;
+}
+
+.tulospalvelu:hover {
+    background-color: white;
+}
